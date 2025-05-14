@@ -16,11 +16,11 @@ Each "page" contains a maximum of eight buttons in classic jukebox red and yello
 
 ### Page Counter
 
-> The page counter helps users to keep track of page navigation. It is increased and decreased based upon which page the user is currently on, and displays the total number of pages.
+The page counter helps users to keep track of page navigation. It is increased and decreased based upon which page the user is currently on, and displays the total number of pages.
 
 ### Pagination controls
 
-> The page navigation controls are located in the upper right corner of the buttonFrame div. When a user clicks on the right triangle, the pageCounter increases by one and the next page of buttons is displayed. When the user clickes the left triangle, the pageCounter decreases by one and the previous page of buttons is displayed.
+The page navigation controls are located in the upper right corner of the buttonFrame div. When a user clicks on the right triangle, the pageCounter increases by one and the next page of buttons is displayed. When the user clickes the left triangle, the pageCounter decreases by one and the previous page of buttons is displayed.
 
 > ## Buttons
 
