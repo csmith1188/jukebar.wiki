@@ -10,12 +10,12 @@ The Play Button partial is implemented on both the Soundboard and Youtube pages.
 
 > ## Soundboard
 
-> The soundboard's input is recieved from the last sound the user clicked (the "selectedSound" item in local storage). The storedAudio div is updated with the input's name property. The play button sends a request to play the input's source file to the formbar.
+The soundboard's input is recieved from the last sound the user clicked (the "selectedSound" item in local storage). The storedAudio div is updated with the input's name property. The play button sends a request to play the input's source file to the formbar.
 
 > ## Youtube
 
-> The youtube ripper's input is recieved from the user's last submitted video (the "selectedVideo" item in local storage.) The storedAudio div is updated with the input's title metadata. The video is then converted into a temporary mp3 file. The file can have a maximum length of 3 minutes, and will cut off after that point. The play button sends a request to play the mp3 file to the formbar. After the formbar recives the request, the temporary file is automatically discarded.
+The youtube ripper's input is recieved from the user's last submitted video (the "selectedVideo" item in local storage.) The storedAudio div is updated with the input's title metadata. The video is then converted into a temporary mp3 file. The file can have a maximum length of 3 minutes, and will cut off after that point. The play button sends a request to play the mp3 file to the formbar. After the formbar recives the request, the temporary file is automatically discarded.
 
 > ## Spotify
 
-> The Spotify page has its own queue system, and does not require the partial to function. However, it is likely going to be neccesary to lower the volume of the spotify queue when audio from the play button is played.
+The Spotify page has its own queue system, and does not require the partial to function. However, it is likely going to be neccesary to lower the volume of the spotify queue when audio from the play button is played.
