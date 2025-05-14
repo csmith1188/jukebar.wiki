@@ -4,7 +4,7 @@
 
 *** 
 
-The Play Button partial is implemented on both the Soundboard and Youtube pages. It is what allows users to send their selected audio to be played over the formbar. The partial displays the name of the selected audio in the red, bolded text, and the required amount of digipogs. When the user clicks the play button (the circular button with a green traingle in the middle), the user's audio request is sent to the formbar.
+> The Play Button partial is implemented on both the Soundboard and Youtube pages. It is what allows users to send their selected audio to be played over the formbar. The partial displays the name of the selected audio in the red, bolded text, and the required amount of digipogs. When the user clicks the play button (the circular button with a green traingle in the middle), the user's audio request is sent to the formbar.
 
 ## Page Implementation
 
