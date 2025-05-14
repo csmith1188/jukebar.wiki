@@ -6,19 +6,19 @@
 
 ## Features
 
-> ### Search
+> ## Search
 
 The search bar is located within the halfScreen div, a semi-circle that represents the glass viewing screen on a jukebox. In order to search for a sound effect from the list, click on the search bar, and input your desired text, and click the search icon. Sound names that match the input will be re-rendered into new pages and buttons, allowing users to easily locate the correct sound effect.
 
-> ### Pages
+> ## Pages
 
 Each "page" contains a maximum of eight buttons in classic jukebox red and yellow. The number of pages is generated dynamically. When one page is full, it creates another page for the next set of eight.
 
-#### Page Counter
+### Page Counter
 
 The page counter helps users to keep track of page navigation. It is increased and decreased based upon which page the user is currently on, and displays the total number of pages.
 
-#### Pagination controls
+### Pagination controls
 
 The page navigation controls are located in the upper right corner of the buttonFrame div. When a user clicks on the right triangle, the pageCounter increases by one and the next page of buttons is displayed. When the user clickes the left triangle, the pageCounter decreases by one and the previous page of buttons is displayed.
 
