@@ -2,6 +2,8 @@
 
 > The Youtube Ripper is used to extract and play audio from a provided Youtube video. The user provides a valid Youtube URL, and it and its metadata are converted into a temporary audio file for use with the Formbar.
 
+***
+
 ## Features
 
 > ## URL Input
