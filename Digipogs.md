@@ -4,7 +4,7 @@
 
 ***
 
-# Using Digipogs in Jukebar
+## Using Digipogs in Jukebar
 
 **Digipogs have yet to be implemented into Jukebar.**
 
