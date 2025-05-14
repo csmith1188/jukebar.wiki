@@ -2,6 +2,8 @@
 
 > Jukebar's Soundboard is an innovative twist on a tradtional soundboard setup. The Soundboard has mulitple pages of sound effects that users can navigate to using the arrow buttons. Pages are re-rendered when a user searches for a specific sound effect, displaying all sound effects with names that match the serach input.
 
+***
+
 ## Features
 
 > ## Search
