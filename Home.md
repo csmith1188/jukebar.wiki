@@ -1,4 +1,5 @@
 # Jukebar
+
 > Jukebar is a Formbar.js plugin/app that allows users to play audio. When Formbar.js is running on a Rasberry Pi, audio requests play over connected speakers. It allows users to request audio using three different methods: from a pre-installed Soundboard (designed to look like a Jukebox), by extracting audio from a Youtube URL, and playing entire songs via Spotify API. Jukebar utilizes JavaScript and node.js. It is optimized for Google Chrome, but works in all modern browsers.
 
 ## Features
