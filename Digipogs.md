@@ -18,9 +18,13 @@ Digipogs are the virtual currency used in Jukebar to pay for music actions. User
   - **2nd place**: 5 Digipogs off (pay 45)
   - **3rd place**: 3 Digipogs off (pay 47)
 
-**Skip the Current Song** - 125 Digipogs (fixed price)
+**Skip the Current Song** - 100 Digipogs (fixed price)
 - Skip the currently playing track immediately
 - No discounts apply to skips
+
+**Skip Shield** - 75 Digipogs (fixed price)
+- Allows the user to buy 1 skip and block a single skip attempt. Multiple shields can be purchased for a song at once and can block as many skip attempts as there are shields on the song.
+- No discounts apply to the shields
 
 ### How Payment Works
 
