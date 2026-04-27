@@ -23,9 +23,9 @@ Digipogs are the in-app currency used for most user actions in Jukebar. Costs ar
 ## Discounts and Bypass Rules
 
 - Leaderboard discounts apply to normal song queue purchases:
-  - 1st place: `-10`
-  - 2nd place: `-5`
-  - 3rd place: `-3`
+  - 1st place: `10 digipogs off`
+  - 2nd place: `5 digipogs off`
+  - 3rd place: `3 digipogs off`
 - Owners can perform paid actions without Digipog charges.
 - Anonymous mode allows queueing without leaderboard attribution, but payment logic still applies unless bypassed by owner status.
 
