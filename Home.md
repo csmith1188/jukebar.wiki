@@ -10,7 +10,7 @@ The Spotify Player uses the Spotify Web API to let users search and play. When a
 
 ### Teacher Panel
 
-A teacher control panel that allows staff to manage content by banning specific songs and reviewing user transactions with an easy search feature.
+A teacher control panel that allows staff to manage content by banning specific songs and reviewing user transactions with an easy search feature. It also allows management of class playlists.
 
 ### Leaderboard
 
