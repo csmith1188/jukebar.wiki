@@ -1,17 +1,23 @@
-Jukebar is a Node.js app and a plugin for Formbar.js that turns a device into a networked jukebox.
+Jukebar is a Node.js classroom jukebox that connects Spotify playback, Formbar authentication, and Digipog-based purchases into one shared real-time experience.
 
-## Features
+## Core Features
 
-***
+- Spotify search and queueing with shared playback state
+- Session-based Formbar login and permission-aware access control
+- Digipog purchases for songs, skips, skip shields, ban-vote starts, and playlist actions
+- Teacher moderation tools (song bans, user bans, transaction review, diagnostics)
+- Weekly leaderboard with automatic reset
+- Socket.IO updates for queue/playback activity across connected clients
+- JukePix bridge for visual displays with global defaults and per-track/artist overrides
 
-### Spotify Player
+## Main User Areas
 
-The Spotify Player uses the Spotify Web API to let users search and play. When a user clicks "Add to Queue" the selected track is added to the shared playback queue. The queue and the currently playing item update in real time so everyone connected sees the same information.
+- `/spotify` (or `/`) - main playback and queue interface
+- `/leaderboard` - weekly ranking and reset visibility
+- `/teacher` - moderation, bans, playlists, queue history, and settings controls
 
-### Teacher Panel
+## Wiki Pages
 
-A teacher control panel that allows staff to manage content by banning specific songs and reviewing user transactions with an easy search feature. It also allows management of class playlists.
-
-### Leaderboard
-
-A weekly leaderboard that highlights the top users who’ve played the most songs. The rankings reset every Monday.
+- [[Spotify]] - how playback, queueing, and protections work
+- [[Digipogs]] - payment model and default costs
+- [[Jukepix]] - integration and configuration details
