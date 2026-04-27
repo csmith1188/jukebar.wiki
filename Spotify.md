@@ -1,19 +1,31 @@
-# Spotify Player
+# Spotify in Jukebar
 
-> Jukebar uses the Spotify Web API to let users search for, preview, and queue songs. The queue system allows multiple users to request songs at any given time, on a first-come, first-serve basis. Each song request requires a Digipog payment (50 Digipogs base price, with leaderboard discounts available).
+Jukebar uses the Spotify Web API for search, queue control, and playback state synchronization.
 
-***
+## User Features
 
-## Features
+- Search Spotify tracks and queue them with Digipog-backed purchase flow
+- View currently playing track and upcoming queue in real time
+- Buy skip shields for queued songs to block incoming skip attempts
+- See recently queued history (with album art) and clear personal history
+- Queue from teacher-allowed Spotify playlists with automatic quote/cost handling
+- Queue from custom playlists created in the app
 
-> ## Search
+## Queue and Playback Behavior
 
-The search bar is located in the leftmost column. To search for a song on Spotify, click on the search bar and enter your desired text. Results appear below showing matching tracks with album art, song title, and artist name. Click the play button on any track to add it to the queue (requires payment). Artists and their albums albums also appear, allowing you to look through them.
+- Queue state is synchronized over Socket.IO for all connected clients.
+- Skip actions can be blocked by active shields; blocked attempts consume one shield.
+- Internal queue endpoints and state reconciliation keep app state aligned with Spotify playback.
+- Teacher/owner users can perform elevated queue operations.
 
-> ## Currently Playing
+## Playlist Integrations
 
-The label with "Currently Playing", displays details about the current song. This includes the song's cover art, title, and artist. The display updates in real time as songs play.
+- **Teacher Playlist Allowlist:** teachers can allow/disallow Spotify playlists for class use.
+- **Allowed Playlist Quote:** queue price is computed from playlist track count.
+- **Custom Playlists:** class-scoped user playlists support create, add song, remove song, and queue.
 
-> ## Queue
+## Access and Reliability
 
-Under the currently playing, displays a preview of song requests that haven't been played yet. These include the requests of other users on different devices connected to the same Formbar instance. The queue shows upcoming tracks in order, and updates automatically as songs are added or played.
+- Spotify endpoints are protected by session/auth checks.
+- Teacher tools and diagnostics are restricted to permission `>= 4` or owner.
+- Dedicated diagnostics endpoints help verify Spotify API health and playback readiness.
