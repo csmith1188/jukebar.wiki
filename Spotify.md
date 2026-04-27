@@ -8,7 +8,7 @@
 
 > ## Search
 
-The search bar is located in the leftmost column. To search for a song on Spotify, click on the search bar and enter your desired text. Results appear below showing matching tracks with album art, song title, and artist name. Click the play button on any track to add it to the queue (requires payment).
+The search bar is located in the leftmost column. To search for a song on Spotify, click on the search bar and enter your desired text. Results appear below showing matching tracks with album art, song title, and artist name. Click the play button on any track to add it to the queue (requires payment). Artists and their albums albums also appear, allowing you to look through them.
 
 > ## Currently Playing
 
