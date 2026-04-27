@@ -1,11 +1,33 @@
-# What is Jukepix
-Jukepix is an extension of the app that uses the Formpix API to display information about the currently playing song.
+# JukePix Integration
 
-# How to set up Jukepix
-To set up Jukepix, you'll need a few things first:
-* Your Formpix URL
-* The Formbar API key you want to use
-* The amount of panels you are using
-* The length of the bar you have in pixels: e.g., 300
+JukePix connects Jukebar to Formpix using the API, so now-playing data and visual effects can be rendered on the external panels.
 
-After you have the required settings in the .env file, you still need to enable them. To do so, navigate to the teacher page and click the Enable Jukepix button. After that, your Formpix should display a "Jukepix Enabled" message, and then instantly show the currently playing song and its remaining time. 
+## Required Environment Variables
+
+- `JUKEPIX_ENABLED` - enables/disables bridge availability (default: `false`)
+- `JUKEPIX_URL` - base URL for JukePix/Formpix API
+- `JUKEPIX_API_KEY` - API key used for authenticated requests
+- `JUKEPIX_LENGTH` - display/panel length value used by visual rendering
+
+## Runtime Controls
+
+- Teachers can toggle JukePix on/off from the app.
+- Status can be checked from dedicated JukePix status endpoints.
+- Visual defaults can be read, updated, and reset.
+- Per-song and per-artist overrides can be created, updated, removed, and resolved.
+- Available sound options for skip/shield behavior are exposed via settings endpoints.
+
+## Configuration Model
+
+JukePix settings are split into:
+
+- **Global defaults** for baseline behavior
+- **Overrides** for targeted artist/song customizations
+
+This allows classes to keep a consistent visual baseline while applying custom effects to specific content.
+
+## Troubleshooting
+
+- Confirm `JUKEPIX_ENABLED=true` and valid `JUKEPIX_URL`/`JUKEPIX_API_KEY`.
+- Verify teacher permissions when using protected settings controls.
+- Use diagnostics/status routes to validate connectivity before testing overrides.
